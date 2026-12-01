@@ -166,6 +166,9 @@ a.card{color:#f4f4f4;text-decoration:none}a.card:hover{color:#f4f4f4}
 .pill{display:inline-flex;align-items:center;gap:8px;border:1px solid #1f4a40;color:#2ef2c6;font-size:13px;padding:8px 14px;font-family:'Space Grotesk',sans-serif;letter-spacing:.06em}
 .pill i{width:7px;height:7px;border-radius:50%;background:#2ef2c6;animation:blink 1.6s infinite}
 
+.contact-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:48px 72px;align-items:end}
+.contact-card{border-left:1px solid #1f4a40;padding:8px 0 8px 40px}
+
 /* footer */
 .big-box{max-width:1360px;margin:0 auto;container-type:inline-size}
 .big-clip{height:11.6cqw;overflow:hidden}
@@ -198,6 +201,8 @@ a.card{color:#f4f4f4;text-decoration:none}a.card:hover{color:#f4f4f4}
 .xp-row{grid-template-columns:minmax(0,1fr);gap:12px}
 .tk-grid{grid-template-columns:minmax(0,1fr)}
 .why-grid{grid-template-columns:minmax(0,1fr)}
+.contact-grid{grid-template-columns:minmax(0,1fr)}
+.contact-card{border-left:0;border-top:1px solid #1f4a40;padding:32px 0 0}
 .thanks{padding:56px 20px 0 !important;justify-content:center !important;text-align:center}
 .thx{margin-bottom:8px !important}
 .track{padding:0 20px;gap:12px}
@@ -439,27 +444,21 @@ a.card{color:#f4f4f4;text-decoration:none}a.card:hover{color:#f4f4f4}
 <section id="contact" style="position: relative; padding: 160px 40px 120px">
 <div class="blob" style="width: 520px; height: 520px; left: 8%; top: 40px; background: radial-gradient(circle, rgba(18,120,98,.3), rgba(0,0,0,0) 70%)" aria-hidden="true"></div>
 <div style="position: relative; max-width: 1360px; margin: 0 auto">
+<div class="contact-grid">
+<div>
 <div data-reveal="1" style="display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 28px"><span class="pill"><i></i>Currently open to roles</span><span class="pill">Product Designer</span><span class="pill">AI Product Designer</span></div>
 <h2 class="sec-h" data-reveal="1" style="margin-bottom: 24px">Let’s build.</h2>
-<p data-reveal="1" style="margin: 0 0 64px; max-width: 640px; font-size: 18px; line-height: 1.6; color: #a9a9a9">I’m looking for product design roles where I can own complex workflows, build AI-ready interfaces, and work closely with product and engineering. Based in India · open to remote and relocation.</p>
-<div data-reveal="1" style="display: flex; flex-wrap: wrap; gap: 48px; align-items: stretch">
-<form class="term" style="flex: 1 1 420px; max-width: 600px" data-on="submit:onSubmit">
-<div style="display: flex; gap: 8px; margin-bottom: 18px" aria-hidden="true"><span class="dot"></span><span class="dot"></span><span class="dot on"></span></div>
-<div class="f-row"><label class="f-lbl" for="pj-name">name<br>&gt;</label><input id="pj-name" class="f-in" type="text" placeholder="who’s this?" data-b-value="{{name}}" autocomplete="name" data-on="input:onName" data-bound></div>
-<div class="f-row"><label class="f-lbl" for="pj-msg">msg<br>&gt;</label><textarea id="pj-msg" class="f-in" rows="3" placeholder="Type your message to Pratishtha" data-b-value="{{msg}}" data-on="input:onMsg" data-bound></textarea></div>
-<div style="display: flex; align-items: center; gap: 20px; flex-wrap: wrap; margin-top: 28px">
-<a class="send" data-b-href="{{mailto}}" data-on="click:onSend" data-bound>SEND <span aria-hidden="true">↵</span></a>
-<div class="dc-if" data-if="sent"><span class="mono" style="font-size: 13px; color: #2ef2c6">&gt; opening your mail app… ✓</span></div>
+<p data-reveal="1" style="margin: 0; max-width: 640px; font-size: 18px; line-height: 1.6; color: #a9a9a9">I’m looking for product design roles where I can own complex workflows, build AI-ready interfaces, and work closely with product and engineering. Based in India · open to remote and relocation.</p>
 </div>
-</form>
-<div style="flex: 1 1 300px; display: flex; flex-direction: column; justify-content: space-between; gap: 40px">
+<div class="contact-card" data-reveal="1">
+<div class="eyebrow" style="font-size: 12px; margin-bottom: 18px">Get in touch</div>
 <div style="display: flex; flex-direction: column; gap: 6px">
 <a class="ci" href="mailto:pratishthajoshi99@gmail.com"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1"></rect><path d="m3 6 9 7 9-7"></path></svg>pratishthajoshi99@gmail.com</a>
 <a class="ci" href="tel:+917668848283"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"></path></svg>+91 7668848283</a>
 <a class="ci" href="https://www.linkedin.com/in/pratishthajoshi" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"></path></svg>linkedin.com/in/pratishthajoshi</a>
 <a class="ci" href="https://www.behance.net/pratishthajoshi" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 7h5a2.5 2.5 0 0 1 0 5H3zM3 12h6a2.5 2.5 0 0 1 0 5H3zM14 13h7a3.5 3.5 0 1 0-1 3M15 7h5"></path></svg>behance.net/pratishthajoshi</a>
 </div>
-<div><a class="dl" href="assets/Pratishtha_Joshi_Resume.pdf" download="Pratishtha_Joshi_Resume.pdf" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 2v9M4 7l4 4 4-4M3 14h10"></path></svg>DOWNLOAD RESUME</a></div>
+<div style="margin-top: 32px"><a class="dl" href="assets/Pratishtha_Joshi_Resume.pdf" download="Pratishtha_Joshi_Resume.pdf" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 2v9M4 7l4 4 4-4M3 14h10"></path></svg>DOWNLOAD RESUME</a></div>
 </div>
 </div>
 </div>
